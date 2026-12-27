@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dakshbusiness4444-web.github.io/sitemap.xml

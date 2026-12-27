@@ -1,0 +1,1 @@
+import"./local-form.CMwt_y9J.js";document.querySelectorAll(`[data-pick]`).forEach(e=>e.onclick=()=>{let t=document.querySelector(`[name=partnerType]`);t.value=e.dataset.pick,t.dispatchEvent(new Event(`input`,{bubbles:!0})),document.querySelector(`#inquiry`).scrollIntoView(),document.querySelector(`[name=name]`).focus({preventScroll:!0})});
